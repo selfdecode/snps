@@ -25,8 +25,6 @@ autodoc_mock_imports = [
     "numpy",
     "pandas",
     "pandas.api.types",
-    "matplotlib",
-    "matplotlib.collections",
 ]
 
 sys.path.insert(0, os.path.abspath("../"))
